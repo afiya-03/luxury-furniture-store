@@ -1,0 +1,196 @@
+/* =================
+ CONTACT SECTION
+================= */
+
+
+.contact-section{
+
+
+padding:80px 10%;
+
+background:#f8f8f8;
+
+
+}
+
+
+
+
+.contact-section h2{
+
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:40px;
+
+
+}
+
+
+
+
+
+.contact-container{
+
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+
+}
+
+
+
+
+
+.contact-form,
+.contact-info{
+
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+
+}
+
+
+
+
+
+.contact-form h3,
+.contact-info h3{
+
+
+font-size:28px;
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+
+.contact-form input,
+.contact-form textarea{
+
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:15px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+font-size:16px;
+
+
+}
+
+
+
+
+
+.contact-form button{
+
+
+width:100%;
+
+padding:15px;
+
+background:#111;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+font-size:18px;
+
+cursor:pointer;
+
+
+}
+
+
+
+
+
+.contact-form button:hover{
+
+
+background:#d4a017;
+
+
+}
+
+
+
+
+.contact-info p{
+
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+
+/* TABLET */
+
+@media(max-width:992px){
+
+
+.contact-container{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+}
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:576px){
+
+
+.contact-section h2{
+
+
+font-size:30px;
+
+
+}
+
+
+
+}
